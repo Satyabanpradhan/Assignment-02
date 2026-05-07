@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica', 'Arial', sans-serif;
+}
+
+body {
+    background-color: #f5f5f5;
+    color: #4a0000; /* Dark maroon color from image */
+    padding: 40px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.star-icon {
+    font-size: 30px;
+    color: #ff3b3b;
+}
+
+/* Typography Styles */
+.main-title {
+    font-size: 64px;
+    line-height: 0.9;
+    margin-top: 40px;
+    letter-spacing: -2px;
+}
+
+.outline-text {
+    color: transparent;
+    -webkit-text-stroke: 1px #4a0000;
+}
+
+.circle-graphic {
+    display: inline-block;
+    width: 60px;
+    height: 35px;
+    background: radial-gradient(circle, #ff6b3b, #4a0000);
+    border-radius: 50%;
+    vertical-align: middle;
+}
+
+.description {
+    width: 30%;
+    font-size: 12px;
+    margin: 30px 0 50px 30%; /* Offset to match the image center-right feel */
+    line-height: 1.4;
+    color: #666;
+}
+
+/* Gallery Section */
+.gallery {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 80px;
+}
+
+.project-info {
+    width: 15%;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: underline;
+    text-transform: uppercase;
+}
+
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 85%;
+}
+
+.image-grid img {
+    width: 100%;
+    height: auto;
+    filter: grayscale(20%);
+    aspect-ratio: 1;
+    background: rgb(84, 84, 240);
+    border-radius:  10px;
+    transition: transform 0.3s ease, filter 0.3s ease;
+    transform-origin:   center;
+    box-shadow: 3px 5px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* Footer Section */
+.bottom-cta {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.sub-title {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.footer-desc {
+    max-width: 500px;
+    margin: 0 auto;
+    font-size: 10px;
+    color: #888;
+}
